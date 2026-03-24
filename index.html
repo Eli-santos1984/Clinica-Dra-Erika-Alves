@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra Erika Alves | Odontopediatria Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background: #f8fbfb;
+}
+
+/* HERO COM FUNDO INFANTIL */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.3)),
+                url('./fundo.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.2em;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    border-radius: 30px;
+    background: #1abc9c;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a085;
+}
+
+/* SEÇÕES */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #16a085;
+}
+
+/* CARDS PREMIUM */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* SOBRE */
+.sobre img {
+    width: 260px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+/* MAPA */
+iframe {
+    width: 100%;
+    height: 350px;
+    border-radius: 20px;
+    border: none;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 18px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer {
+    background: #16a085;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* ANIMAÇÃO */
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Dra Erika Alves</h1>
+        <p>Odontopediatria com carinho e excelência</p>
+        <a class="btn" href="https://wa.me/5511961273522" target="_blank">
+            Agendar Consulta
+        </a>
+    </div>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section class="fade">
+    <div class="container">
+        <h2>Especialidades</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Odontopediatria</h3>
+                <p>Cuidado especializado para crianças.</p>
+            </div>
+            <div class="card">
+                <h3>Prevenção</h3>
+                <p>Manutenção da saúde bucal desde cedo.</p>
+            </div>
+            <div class="card">
+                <h3>Atendimento Humanizado</h3>
+                <p>Ambiente acolhedor e seguro.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre fade">
+    <div class="container">
+        <h2>Sobre a Doutora</h2>
+        <p>
+            Odontologista especializada em odontopediatria, com atendimento moderno,
+            acolhedor e focado no bem-estar infantil.
+        </p>
+        <img src="./img.png" alt="Dra Erika Alves">
+    </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="fade">
+    <div class="container">
+        <h2>Localização</h2>
+        <iframe src="https://maps.google.com/maps?q=sao%20paulo&output=embed"></iframe>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section class="fade">
+    <div class="container">
+        <h2>Contato</h2>
+        <p>(11) 96127-3522</p>
+        <a class="btn" href="https://www.instagram.com/draerika.odontopediatria?igsh=MWRiYmt1YmZldTg2cg==" target="_blank">
+            Instagram
+        </a>
+    </div>
+</section>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/5511961273522" target="_blank">💬</a>
+
+<footer>
+    © 2026 Dra Erika Alves | Clínica Odontopediátrica Premium
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
